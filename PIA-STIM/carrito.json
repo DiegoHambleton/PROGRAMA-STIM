@@ -1,0 +1,14 @@
+[
+    {
+        "Id": 1,
+        "Titulo": "El extraño mundo",
+        "PublicadoPor": "Juego raro",
+        "Precio": 200.00
+    },
+    {
+        "Id": 2,
+        "Titulo": "Batalla en el espacio",
+        "PublicadoPor": "Juegos de guerra",
+        "Precio": 2500.00
+    }
+]

@@ -1,0 +1,300 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+<!-- Carrusel -->
+<h2 class="mb-3 justify-content-center">Destacados</h2>
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div id="stimCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div id="stimCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="imagen-con-sombra">
+                            <img src="@Url.Content("~/cyberpunk_2077.jpg")" class="d-block w-100" style="height: 500px; object-fit: cover;" alt="Cyberpunk 2077">
+                            <button class="boton-sobre-imagen" onclick="location.href='@Url.Action("Juego", "Home", new { id = 9 })'">Comprar</button>
+                        </div>
+                    </div>
+                        <div class="carousel-item">
+                            <div class="imagen-con-sombra">
+                                <img src="@Url.Content("~/hades.jpg")" class="d-block w-100" style="height: 500px; object-fit: cover;" alt="Hades">
+                                <button class="boton-sobre-imagen" onclick="location.href='@Url.Action("Juego", "Home", new { id = 4 })'">Comprar</button>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="imagen-con-sombra">
+                                <img src="@Url.Content("~/stardew_valley.png")" class="d-block w-100" style="height: 500px; object-fit: cover;" alt="Stardew Valley">
+                                <button class="boton-sobre-imagen" onclick="location.href='@Url.Action("Juego", "Home", new { id = 5 })'">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#stimCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#stimCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tabla-Recomendaciones -->
+    <div class="col-md-4">
+        <h3 class="text-center text-light bg-success py-2 rounded">Recomendaciones de la semana 🎮</h3>
+        <ul class="list-group mb-4">
+            <!-- Agregué mb-4 para separación controlada -->
+            <li class="list-group-item bg-dark text-light">Cyberpunk 2077</li>
+            <li class="list-group-item bg-dark text-light">Hades</li>
+            <li class="list-group-item bg-dark text-light">Stardew Valley</li>
+        </ul>
+
+        <h3 class="text-center text-light bg-success py-2 rounded mb-3">Próximos Lanzamientos</h3>
+        <div class="card game-card mb-3">
+            <!-- Agregué mb-3 para separación -->
+            <img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2025/06/resident-evil-9-requiem-4332969.jpg?tf=3840x" class="card-img-top" alt="Resident Evil 9: Requiem">
+            <div class="card-body text-start">
+                <h5 class="card-title text-center">Resident Evil 9: Requiem</h5>
+                <p class="card-text text-center">Regresa a Racoon City una última vez. 27 Febrero 2026</p>
+                <div class = "text-center">
+                    <a href="@Url.Action("Juego", "Home", new { id = 16 })" class="btn btn-danger btn-sm">Proximamente</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Juegos -->
+    <div class="container my-3">
+        <!-- =================== RPG (3) =================== -->
+        <div class="section-title">RPG</div>
+
+        <div class="container my-5 text-center">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://assetsio.gnwcdn.com/Persona-3-Reload_3C2u8BC.png?width=414&quality=70&format=jpg&auto=webp" class="card-img-top" alt="Persona 3 Reload">
+                        <div class="card-body">
+                            <h5 class="card-title">Persona 3 Reload</h5>
+                            <p class="card-text">Explora la misteriosa "Dark Hour" y enfréntate a tus miedos en este remake moderno del clásico RPG.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 1 })" class="btn btn-primary btn-sm">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://assets.nintendo.com/image/upload/q_auto/f_auto/ncom/software/switch/70010000060320/c0a375d02bff3def365bd98f274fd248c3d313c5f4fdd62590fed270185a9b69" class="card-img-top" alt="Persona 4 Golden">
+                        <div class="card-body">
+                            <h5 class="card-title">Persona 4 Golden</h5>
+                            <p class="card-text">Descubre la verdad detrás de una serie de misteriosos asesinatos en un pequeño pueblo japonés.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 2 })" class="btn btn-warning btn-sm">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000043147/684bd8b00abcbf6dd122727a27c01a337f667bef825f4f4662efad9854b72fd4" class="card-img-top" alt="Persona 5 Royal">
+                        <div class="card-body">
+                            <h5 class="card-title">Persona 5 Royal</h5>
+                            <p class="card-text">Un RPG con estilo inigualable donde los Ladrones Fantasma luchan contra la corrupción de la sociedad japonesa.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 3 })" class="btn btn-danger">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- =================== Indie (3) =================== -->
+        <div class="section-title">INDIE</div>
+
+        <div class="container my-5 text-center">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/capsule_616x353.jpg?t=1758127023" class="card-img-top" alt="Hades">
+                        <div class="card-body">
+                            <h5 class="card-title">Hades</h5>
+                            <p class="card-text">Escapa del inframundo mientras luchas contra dioses y monstruos en este adictivo roguelike lleno de acción y narrativa mitológica.</p>
+                            <a href=" @Url.Action("Juego", "Home", new { id = 4 })" class="btn btn-danger btn-sm">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="@Url.Content("~/stardew_valley.png")" class="card-img-top" alt="Stardew Valley">
+                        <div class="card-body">
+                            <h5 class="card-title">Stardew Vallley</h5>
+                            <p class="card-text">Transforma una granja abandonada en un próspero hogar, cultivando, criando animales y conectando con la comunidad local.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 5 })" class="btn btn-success btn-sm">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000020840/60eebc8f7133f685eddbffbe43c8da617ba0a5d699f2008f9c31c6119d1792af" class="card-img-top" alt="Hollow Knight: Silksong">
+                        <div class="card-body">
+                            <h5 class="card-title">Hollow Knight: Silksong</h5>
+                            <p class="card-text">Acompaña a Hornet en una aventura desafiante por un reino subterráneo lleno de secretos, enemigos mortales y misterios antiguos.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 6 })" class="btn btn-dark">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+       
+        <!-- =================== Shooter (3) =================== -->
+        <div class="section-title">SHOOTER</div>
+
+        <div class="container my-5 text-center">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976730/capsule_616x353.jpg?t=1740682623" class="card-img-top" alt="Halo: The Master Chief Collection">
+                        <div class="card-body">
+                            <h5 class="card-title">Halo: The Master Chief Collection</h5>
+                            <p class="card-text">Revive las épicas batallas del Jefe Maestro en esta colección definitiva que une todos los títulos clásicos de Halo.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 7 })" class="btn btn-success btn-sm">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://e4z6bdbogrg.exactdn.com/wp-content/uploads/2025/10/battlefield-6-file-ef79acde.jpg.webp?strip=all&lossy=1&ssl=1" class="card-img-top" alt="Battlefield 6">
+                        <div class="card-body">
+                            <h5 class="card-title">Battlefield 6</h5>
+                            <p class="card-text">Sumérgete en intensos combates modernos, con guerra a gran escala, vehículos devastadores y tácticas cooperativas realistas.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 8 })" class="btn btn-secondary btn-sm">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1495710/capsule_616x353.jpg?t=1696436134" class="card-img-top" alt="CyberPunk 2077">
+                        <div class="card-body">
+                            <h5 class="card-title">CyberPunk 2077</h5>
+                            <p class="card-text">Explora Night City, una metrópolis futurista llena de peligros, conspiraciones y oportunidades para moldear tu destino.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 9 })" class="btn btn-warning">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- =================== Aventura (3) =================== -->
+        <div class="section-title">AVENTURA</div>
+
+        <div class="container my-5 text-center">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://images.ctfassets.net/wn7ipiv9ue5v/Ob9Sm8SJiJl3jes0v2lYd/2a1af00c09c143f9a2d9abac04a1c26b/RGL_RDR2_LargeTile_768x432_R02.jpg" class="card-img-top" alt="Red Dead Redemption 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Red Dead Redemption 2</h5>
+                            <p class="card-text">Vive la vida de un forajido en el Salvaje Oeste mientras luchas por lealtad, supervivencia y redención en un mundo abierto impresionante.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 10 })" class="btn btn-danger btn-sm">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/96b8627588997030e5a6b56ca5e9944756c8f288/capsule_616x353.jpg?t=1761131270" class="card-img-top" alt="The Witcher 3">
+                        <div class="card-body">
+                            <h5 class="card-title">The Witcher 3</h5>
+                            <p class="card-text">Encarna a Geralt de Rivia en un vasto mundo lleno de monstruos, intrigas políticas y decisiones que cambian el destino de todos.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 11 })" class="btn btn-dark btn-sm">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://gaming-cdn.com/images/products/7325/616x353/god-of-war-pc-juego-steam-europe-cover.jpg?v=1744715989" class="card-img-top" alt="God of War (2018)">
+                        <div class="card-body">
+                            <h5 class="card-title">God of War (2018)</h5>
+                            <p class="card-text">Acompaña a Kratos y su hijo Atreus en un viaje emocional a través de mitos nórdicos repletos de acción y drama familiar.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 12 })" class="btn btn-primary">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- =================== Horror (3) =================== -->
+        <div class="section-title">HORROR</div>
+
+        <div class="container my-5 text-center">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://cdn-ext.fanatical.com/production/product/1280x720/6623a6b1-5f22-4f59-ac72-e251761a2ddb.jpeg" class="card-img-top" alt="Resident Evil 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Resident Evil 2</h5>
+                            <p class="card-text">Sobrevive al horror de Raccoon City mientras investigas misteriosas infecciones y enfrentas criaturas aterradoras.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 13 })" class="btn btn-danger btn-sm">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_616x353.jpg?t=1744248682" class="card-img-top" alt="Silent Hill 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Silent Hill 2</h5>
+                            <p class="card-text">Adéntrate en la perturbadora niebla de Silent Hill, enfrentando tus peores pesadillas y secretos del pasado.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 14 })" class="btn btn-secondary btn-sm">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card game-card">
+                        <img src="https://cdn1.epicgames.com/offer/c4763f236d08423eb47b4c3008779c84/EGS_AlanWake2_RemedyEntertainment_S1_2560x1440-ec44404c0b41bc457cb94cd72cf85872" class="card-img-top" alt="Alan Wake 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Alan Wake II</h5>
+                            <p class="card-text">Descubre la oscuridad que consume a Alan mientras lucha por su cordura en un thriller psicológico lleno de suspenso y misterio.</p>
+                            <a href="@Url.Action("Juego", "Home", new { id = 15 })" class="btn btn-light">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <footer class="bg-dark text-light py-3 mt-5">
+        <div class="container text-center">
+            <p class="mb-1 small">© 2024 STIM - Plataforma de videojuegos</p>
+        </div>
+    </footer>
+
+    <script>
+        // Guardar la posición del scroll antes de ir a la página del juego
+        document.addEventListener('DOMContentLoaded', function() {
+            // Guardar posición actual cuando se hace clic en cualquier botón "Comprar"
+            const comprarButtons = document.querySelectorAll('a[href*="Juego"], button[onclick*="Juego"]');
+
+            comprarButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Usar scrollY en lugar de pageYOffset (que está deprecado)
+                    sessionStorage.setItem('scrollPosition', window.scrollY);
+                });
+            });
+
+            // Restaurar posición al volver
+            const savedPosition = sessionStorage.getItem('scrollPosition');
+            if (savedPosition) {
+                window.scrollTo(0, parseInt(savedPosition));
+                sessionStorage.removeItem('scrollPosition'); // Limpiar después de usar
+            }
+        });
+    </script>
+
+</div>

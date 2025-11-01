@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "Perfil";
+}
+
+<div class="row">
+    <div class="col-md-4 text-center">
+        <img width="250px" src="~/Usuario_predeterminado.png" class="rounded-circle mb-3" alt="Foto de perfil">
+        <h4>Usuario: janedoe</h4>
+        <p>Amante de los videojuegos</p>
+        <p>Nacionalidad: México</p>
+    </div>
+
+    <div class="col-md-8">
+        <h3>Crear cuenta</h3>
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Nombre</label>
+                <input type="text" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Correo electrónico</label>
+                <input type="email" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Contraseña</label>
+                <input type="password" class="form-control">
+            </div>
+
+            <h4>Datos de tarjeta</h4>
+            <div class="mb-3">
+                <label class="form-label">Banco</label>
+                <input type="text" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Número de tarjeta</label>
+                <input type="text" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Fecha de expiración</label>
+                <input type="month" class="form-control">
+            </div>
+
+            <button type="submit" class="btn btn-success">Guardar</button>
+        </form>
+    </div>
+</div>

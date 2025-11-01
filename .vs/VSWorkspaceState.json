@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\PIA-STIM",
+    "\\PIA-STIM\\bin\\Release\\net9.0",
+    "\\PIA-STIM\\Controllers",
+    "\\PIA-STIM\\Views",
+    "\\PIA-STIM\\Views\\Home",
+    "\\PIA-STIM\\Views\\Login",
+    "\\PIA-STIM\\Views\\Shared",
+    "\\PIA-STIM\\wwwroot",
+    "\\PIA-STIM\\wwwroot\\css"
+  ],
+  "SelectedNode": "\\PIA-STIM\\Views\\Home\\Index.cshtml",
+  "PreviewInSolutionExplorer": false
+}

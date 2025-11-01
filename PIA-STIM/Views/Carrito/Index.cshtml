@@ -1,0 +1,54 @@
+﻿@model List<Producto>
+@{
+    ViewData["Title"] = "Carrito";
+    var total = ViewBag.Total;
+}
+
+<h2>Carrito</h2>
+
+<div class="list-group mb-3">
+    @foreach (var producto in Model)
+    {
+        <div class="list-group-item bg-dark text-light d-flex justify-content-between align-items-center">
+            <div>
+                <h5>@producto.Titulo</h5>
+                <small>Publicado por: @producto.PublicadoPor</small>
+            </div>
+            <span>@producto.Precio.ToString("C")</span>
+            <a href="@Url.Action("Eliminar", "Carrito", new { id = producto.Id })" class="btn btn-danger btn-sm">Eliminar</a>
+        </div>
+    }
+</div>
+
+<div class="d-flex justify-content-between">
+    <h4>Total: @ViewBag.Total.ToString("C")</h4>
+    <button class="btn btn-success" onclick="mostrarBotonPaypal()">Finalizar compra</button>
+</div>
+
+<div id="paypal-button-container" class="mt-3" style="display:none;"></div>
+
+<script src="https://www.paypal.com/sdk/js?client-id=AYqitWidgB0Y1Ni8HHdBuV8vhT9LQXrfFYvpy0m_W8gQFI58JLYODVJ1iVj6c6y14DiqjGFDqxy5-RiP&currency=EUR"></script>
+
+<script>
+    function mostrarBotonPaypal() {
+        document.getElementById("paypal-button-container").style.display = "block";
+
+        paypal.Buttons({
+            createOrder: function(data, actions) {
+                return actions.order.create({
+                    purchase_units: [{
+                        amount: {
+                            value: '@ViewBag.Total.ToString("F2").Replace(",", ".")' // Total dinámico
+                        }
+                    }]
+                });
+            },
+            onApprove: function(data, actions) {
+                return actions.order.capture().then(function(details) {
+                    // Redirige a la acción que genera la factura
+                    window.location.href = '/Carrito/GenerarFacturaPDF?nombre=' + details.payer.name.given_name;
+                });
+            }
+        }).render('#paypal-button-container');
+    }
+</script>

@@ -1,0 +1,71 @@
+﻿@model PIA_STIM.Models.Juego
+
+@{
+    ViewData["Title"] = Model.Titulo;
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <!-- Imagen del juego -->
+        <div class="col-md-6">
+            <img src="@Url.Content(Model.ImagenUrl)" class="img-fluid rounded" alt="@Model.Titulo" style="max-height: 500px; object-fit: cover;">
+        </div>
+
+        <!-- Información del juego -->
+        <div class="col-md-6">
+            <h1 class="display-4">@Model.Titulo</h1>
+            <p class="lead">@Model.Descripcion</p>
+
+            <div class="mb-3">
+                <span class="badge bg-primary fs-6">$@Model.Precio.ToString("N2") MXN</span>
+            </div>
+
+            <div class="d-grid gap-2">
+                <button class="btn btn-success btn-lg">Comprar Ahora</button>
+                <button class="btn btn-outline-secondary">Agregar al Carrito</button>
+            </div>
+
+            <hr>
+
+            <div class="game-details">
+                <p><strong>Género:</strong> @Model.Genero</p>
+                <p><strong>Fecha de Estreno:</strong> @Model.FechaEstreno.ToString("dd/MM/yyyy")</p>
+                <p><strong>Desarrollador:</strong> @Model.Desarrollador</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Requerimientos -->
+    <div class="row mt-5">
+        <div class="col-12">
+            <h3>Requerimientos del Sistema</h3>
+            <div class="card">
+                <div class="card-body">
+                    <p class="card-text">@Model.Requerimientos</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reseñas -->
+    <div class="row mt-5">
+        <div class="col-12">
+            <h3>Reseñas</h3>
+            @foreach (var resena in Model.Resenas)
+            {
+                <div class="card mb-2">
+                    <div class="card-body">
+                        <p class="card-text">@resena</p>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+
+    <!-- Botón volver -->
+    <div class="row mt-4">
+        <div class="col-12">
+            <a href="@Url.Action("Index")" class="btn btn-outline-primary">← Volver al Catálogo</a>
+        </div>
+    </div>
+</div>

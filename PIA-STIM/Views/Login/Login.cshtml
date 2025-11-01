@@ -1,0 +1,23 @@
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<h2>Iniciar sesión</h2>
+
+<form method="post">
+    <label>Usuario:</label>
+    <input type="text" name="nombre" required />
+    <br />
+    <label>Contraseña:</label>
+    <input type="password" name="contraseña" required />
+    <br />
+    <button type="submit">Entrar</button>
+</form>
+@if (ViewBag.Mensaje != null)
+{
+<script>
+        mostrarToast("@ViewBag.Mensaje", "@ViewBag.Tipo");
+</script>
+}
+
+

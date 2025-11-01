@@ -1,0 +1,509 @@
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\bin\Debug\net9.0\appsettings.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.staticwebassets.runtime.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.staticwebassets.endpoints.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.exe
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.deps.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.runtimeconfig.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.pdb
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.AssemblyInfoInputs.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.AssemblyInfo.cs
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.csproj.CoreCompileInputs.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.RazorAssemblyInfo.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.RazorAssemblyInfo.cs
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\bundle\PIA-STIM.styles.css
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\projectbundle\PIA-STIM.bundle.scp.css
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\mg008eci6g-61n19gt1b8.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\fjqlsdir4q-xtxxf3hu2r.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\p98qg08bzk-bqjiyaj88i.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\aq5759trc6-c2jlpeoesf.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5hqhy5y2y6-erw9l3u2r3.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3329rwfknx-aexeepp0ev.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\6s89yjl20s-d7shbmvgxk.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\8kip8b2rnu-ausgxo2sd3.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\abph4ddd35-k8d9w2qqmf.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\bn3rec65mu-cosvhxvwiu.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\8ladwv3ckm-ub07r2b239.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\7igxjds6e3-fvhpjtyr6v.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\kfbbfqfopt-b7pk76d08c.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5i4l9t64ik-fsbi9cje9m.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\c8iudtjr5s-rzd6atqjts.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\no3ktnlr4c-ee0r1s7dh0.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0dz09u6j9j-dxx9fxp4il.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\vlhk18ysrl-jd9uben2k1.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\tk8mwdzzii-khv3u5hwcm.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\x22k8jqz9v-r4e9w2rdcm.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\vjwap78lbr-lcd1t2u6c8.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3ryh9pzpx7-c2oey78nd0.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\35qe8wet9v-tdbxkamptv.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\ewzwvj3m7o-j5mq2jizvt.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0m9qw5ow26-06098lyss8.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\b5oh31cbkv-nvvlpmu67g.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\dhbg81myrk-s35ty4nyc5.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\oj428i3u1e-pj5nd1wqec.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\udypboax8c-46ein0sx1k.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\g2d7pkhupo-v0zj4ognzu.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\9bjx4l12ub-37tfw0ft22.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\oglia3hlp4-hrwsygsryq.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\sgppz7o025-pk9g2wxc8p.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\yf2qsx7pcc-ft3s53vfgj.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\yxw8nfo5b3-6cfz1n2cew.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\u5jx4y36an-6pdc2jztkx.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\t513kqqjxw-493y06b0oq.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0m9nm01q7v-iovd86k7lj.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\h2ym5abs8m-vr1egmr9el.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3p4bqag5pg-kbrnm935zg.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\10xzgd5kln-jj8uyg4cgr.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\525d6fvpo0-y7v9cxd14o.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3nhye8sqk7-notf2xhcfb.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\qgmynhcvvs-h1s4sie4z3.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\79btjcvohm-63fj8s7r0e.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\t3bqxbgaze-0j3bgjxly4.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0lo1cltdf7-47otxtyo56.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\k40tip67bi-4v8eqarkd7.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\ltwu437nhs-356vix0kms.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\1pwbl3dou3-83jwlth58m.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\knwa0iedw4-mrlpezrjn3.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\enemezm087-lzl9nlhx6b.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\qagl7bnz8k-ag7o75518u.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\tbfptnbqf8-x0q3zqp4vz.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0ushsoet1i-0i3buxo5is.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\uc9alz5pnh-o1o13a6vjx.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\jhrqucxpnr-ttgo8qnofa.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\b2juu3defi-2z0ns9nrw6.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\s8mg994e69-muycvpuwrr.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\gqo5u1wq97-87fc7y1x7t.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\bvtg6mosve-mlv21k5csn.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\6ftvkij2vq-h01kq4684p.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5osg5nmx8o-116k70e1yj.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\kfhdrk8dx2-116k70e1yj.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\refint\PIA-STIM.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.pdb
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.genruntimeconfig.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRAMAS BOOTSTRAP\PIA-STIM\PIA-STIM\obj\Debug\net9.0\ref\PIA-STIM.dll
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\bin\Debug\net9.0\appsettings.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.staticwebassets.runtime.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.staticwebassets.endpoints.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.exe
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.deps.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.runtimeconfig.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.dll
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.pdb
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.AssemblyInfoInputs.cache
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.AssemblyInfo.cs
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.csproj.CoreCompileInputs.cache
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.RazorAssemblyInfo.cache
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.RazorAssemblyInfo.cs
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\bundle\PIA-STIM.styles.css
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\projectbundle\PIA-STIM.bundle.scp.css
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\mg008eci6g-61n19gt1b8.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\fjqlsdir4q-xtxxf3hu2r.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\p98qg08bzk-bqjiyaj88i.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\aq5759trc6-c2jlpeoesf.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5hqhy5y2y6-erw9l3u2r3.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3329rwfknx-aexeepp0ev.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\6s89yjl20s-d7shbmvgxk.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\8kip8b2rnu-ausgxo2sd3.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\abph4ddd35-k8d9w2qqmf.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\bn3rec65mu-cosvhxvwiu.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\8ladwv3ckm-ub07r2b239.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\7igxjds6e3-fvhpjtyr6v.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\kfbbfqfopt-b7pk76d08c.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5i4l9t64ik-fsbi9cje9m.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\c8iudtjr5s-rzd6atqjts.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\no3ktnlr4c-ee0r1s7dh0.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0dz09u6j9j-dxx9fxp4il.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\vlhk18ysrl-jd9uben2k1.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\tk8mwdzzii-khv3u5hwcm.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\x22k8jqz9v-r4e9w2rdcm.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\vjwap78lbr-lcd1t2u6c8.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3ryh9pzpx7-c2oey78nd0.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\35qe8wet9v-tdbxkamptv.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\ewzwvj3m7o-j5mq2jizvt.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0m9qw5ow26-06098lyss8.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\b5oh31cbkv-nvvlpmu67g.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\dhbg81myrk-s35ty4nyc5.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\oj428i3u1e-pj5nd1wqec.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\udypboax8c-46ein0sx1k.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\g2d7pkhupo-v0zj4ognzu.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\9bjx4l12ub-37tfw0ft22.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\oglia3hlp4-hrwsygsryq.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\sgppz7o025-pk9g2wxc8p.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\yf2qsx7pcc-ft3s53vfgj.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\yxw8nfo5b3-6cfz1n2cew.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\u5jx4y36an-6pdc2jztkx.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\t513kqqjxw-493y06b0oq.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0m9nm01q7v-iovd86k7lj.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\h2ym5abs8m-vr1egmr9el.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3p4bqag5pg-kbrnm935zg.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\10xzgd5kln-jj8uyg4cgr.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\525d6fvpo0-y7v9cxd14o.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3nhye8sqk7-notf2xhcfb.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\qgmynhcvvs-h1s4sie4z3.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\79btjcvohm-63fj8s7r0e.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\t3bqxbgaze-0j3bgjxly4.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0lo1cltdf7-47otxtyo56.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\k40tip67bi-4v8eqarkd7.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\ltwu437nhs-356vix0kms.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\1pwbl3dou3-83jwlth58m.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\knwa0iedw4-mrlpezrjn3.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\enemezm087-lzl9nlhx6b.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\qagl7bnz8k-ag7o75518u.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\tbfptnbqf8-x0q3zqp4vz.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0ushsoet1i-0i3buxo5is.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\uc9alz5pnh-o1o13a6vjx.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\jhrqucxpnr-ttgo8qnofa.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\b2juu3defi-2z0ns9nrw6.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\s8mg994e69-muycvpuwrr.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\gqo5u1wq97-87fc7y1x7t.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\bvtg6mosve-mlv21k5csn.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5osg5nmx8o-116k70e1yj.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\kfhdrk8dx2-116k70e1yj.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.dll
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\refint\PIA-STIM.dll
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.pdb
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.genruntimeconfig.cache
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\ref\PIA-STIM.dll
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\6ftvkij2vq-ugcu5n6k37.gz
+C:\Users\ronal\OneDrive\Desktop\PIA-STIM\PIA-STIM\bin\Debug\net9.0\usuarios.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.AssemblyInfoInputs.cache
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.AssemblyInfo.cs
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.csproj.CoreCompileInputs.cache
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.RazorAssemblyInfo.cache
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.RazorAssemblyInfo.cs
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\refint\PIA-STIM.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.pdb
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\appsettings.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\usuarios.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\carrito.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.staticwebassets.runtime.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.staticwebassets.endpoints.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.exe
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.deps.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.runtimeconfig.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.pdb
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\bundle\PIA-STIM.styles.css
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\projectbundle\PIA-STIM.bundle.scp.css
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\6ftvkij2vq-ugcu5n6k37.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\mg008eci6g-61n19gt1b8.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\fjqlsdir4q-xtxxf3hu2r.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\p98qg08bzk-bqjiyaj88i.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\aq5759trc6-c2jlpeoesf.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5hqhy5y2y6-erw9l3u2r3.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3329rwfknx-aexeepp0ev.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\6s89yjl20s-d7shbmvgxk.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\8kip8b2rnu-ausgxo2sd3.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\abph4ddd35-k8d9w2qqmf.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\bn3rec65mu-cosvhxvwiu.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\8ladwv3ckm-ub07r2b239.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\7igxjds6e3-fvhpjtyr6v.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\kfbbfqfopt-b7pk76d08c.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5i4l9t64ik-fsbi9cje9m.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\c8iudtjr5s-rzd6atqjts.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\no3ktnlr4c-ee0r1s7dh0.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0dz09u6j9j-dxx9fxp4il.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\vlhk18ysrl-jd9uben2k1.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\tk8mwdzzii-khv3u5hwcm.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\x22k8jqz9v-r4e9w2rdcm.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\vjwap78lbr-lcd1t2u6c8.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3ryh9pzpx7-c2oey78nd0.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\35qe8wet9v-tdbxkamptv.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\ewzwvj3m7o-j5mq2jizvt.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0m9qw5ow26-06098lyss8.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\b5oh31cbkv-nvvlpmu67g.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\dhbg81myrk-s35ty4nyc5.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\oj428i3u1e-pj5nd1wqec.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\udypboax8c-46ein0sx1k.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\g2d7pkhupo-v0zj4ognzu.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\9bjx4l12ub-37tfw0ft22.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\oglia3hlp4-hrwsygsryq.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\sgppz7o025-pk9g2wxc8p.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\yf2qsx7pcc-ft3s53vfgj.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\yxw8nfo5b3-6cfz1n2cew.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\u5jx4y36an-6pdc2jztkx.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\t513kqqjxw-493y06b0oq.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0m9nm01q7v-iovd86k7lj.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\h2ym5abs8m-vr1egmr9el.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3p4bqag5pg-kbrnm935zg.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\10xzgd5kln-jj8uyg4cgr.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\525d6fvpo0-y7v9cxd14o.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3nhye8sqk7-notf2xhcfb.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\qgmynhcvvs-h1s4sie4z3.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\79btjcvohm-63fj8s7r0e.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\t3bqxbgaze-0j3bgjxly4.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0lo1cltdf7-47otxtyo56.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\k40tip67bi-4v8eqarkd7.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\ltwu437nhs-356vix0kms.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\1pwbl3dou3-83jwlth58m.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\knwa0iedw4-mrlpezrjn3.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\enemezm087-lzl9nlhx6b.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\qagl7bnz8k-ag7o75518u.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\tbfptnbqf8-x0q3zqp4vz.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0ushsoet1i-0i3buxo5is.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\uc9alz5pnh-o1o13a6vjx.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\jhrqucxpnr-ttgo8qnofa.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\b2juu3defi-2z0ns9nrw6.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\s8mg994e69-muycvpuwrr.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\gqo5u1wq97-87fc7y1x7t.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\bvtg6mosve-mlv21k5csn.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5osg5nmx8o-116k70e1yj.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\kfhdrk8dx2-116k70e1yj.gz
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.genruntimeconfig.cache
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\ref\PIA-STIM.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.csproj.AssemblyReference.cache
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.BarCodes.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.Charting.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.Cryptography.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.Quality.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.Shared.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.Snippets.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.System.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.WPFonts.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.csproj.Up2Date
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharpCore.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\ICSharpCode.SharpZipLib.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\SixLabors.Fonts.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\SixLabors.ImageSharp.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\de\PdfSharpCore.resources.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Black.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-BlackItalic.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Bold.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-BoldItalic.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-ExtraBold.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-ExtraLight.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Italic.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Light.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-LightItalic.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Medium.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-MediumItalic.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Regular.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-SemiBold.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Thin.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-ThinItalic.ttf
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\OFL.txt
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\QuestPDF.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-arm64\native\libqpdf.so
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libqpdf.so
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-x64\native\libqpdf.so
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\osx-arm64\native\libqpdf.dylib
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\osx-x64\native\libqpdf.dylib
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\libstdc++-6.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\libwinpthread-1.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\qpdf.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\zlib1.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\libstdc++-6.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\libwinpthread-1.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\qpdf.dll
+C:\Users\emili\Downloads\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\zlib1.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\appsettings.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\carrito.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\usuarios.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Black.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-BlackItalic.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Bold.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-BoldItalic.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-ExtraBold.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-ExtraLight.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Italic.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Light.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-LightItalic.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Medium.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-MediumItalic.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Regular.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-SemiBold.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-Thin.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\Lato-ThinItalic.ttf
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\LatoFont\OFL.txt
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.staticwebassets.runtime.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.staticwebassets.endpoints.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.exe
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.deps.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.runtimeconfig.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PIA-STIM.pdb
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.BarCodes.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.Charting.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.Cryptography.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.Quality.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.Shared.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.Snippets.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.System.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.WPFonts.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharp.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\PdfSharpCore.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\QuestPDF.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\ICSharpCode.SharpZipLib.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\SixLabors.Fonts.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\SixLabors.ImageSharp.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\de\PdfSharpCore.resources.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-arm64\native\libqpdf.so
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libqpdf.so
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\linux-x64\native\libqpdf.so
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\osx-arm64\native\libqpdf.dylib
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\osx-x64\native\libqpdf.dylib
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\libstdc++-6.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\libwinpthread-1.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\qpdf.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x64\native\zlib1.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\libstdc++-6.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\libwinpthread-1.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\qpdf.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\bin\Debug\net9.0\runtimes\win-x86\native\zlib1.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.csproj.AssemblyReference.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.AssemblyInfoInputs.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.AssemblyInfo.cs
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.csproj.CoreCompileInputs.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.RazorAssemblyInfo.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.RazorAssemblyInfo.cs
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\bundle\PIA-STIM.styles.css
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\scopedcss\projectbundle\PIA-STIM.bundle.scp.css
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\mg008eci6g-61n19gt1b8.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\fjqlsdir4q-xtxxf3hu2r.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\p98qg08bzk-bqjiyaj88i.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\aq5759trc6-c2jlpeoesf.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5hqhy5y2y6-erw9l3u2r3.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3329rwfknx-aexeepp0ev.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\6s89yjl20s-d7shbmvgxk.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\8kip8b2rnu-ausgxo2sd3.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\abph4ddd35-k8d9w2qqmf.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\bn3rec65mu-cosvhxvwiu.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\8ladwv3ckm-ub07r2b239.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\7igxjds6e3-fvhpjtyr6v.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\kfbbfqfopt-b7pk76d08c.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5i4l9t64ik-fsbi9cje9m.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\c8iudtjr5s-rzd6atqjts.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\no3ktnlr4c-ee0r1s7dh0.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0dz09u6j9j-dxx9fxp4il.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\vlhk18ysrl-jd9uben2k1.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\tk8mwdzzii-khv3u5hwcm.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\x22k8jqz9v-r4e9w2rdcm.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\vjwap78lbr-lcd1t2u6c8.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3ryh9pzpx7-c2oey78nd0.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\35qe8wet9v-tdbxkamptv.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\ewzwvj3m7o-j5mq2jizvt.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0m9qw5ow26-06098lyss8.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\b5oh31cbkv-nvvlpmu67g.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\dhbg81myrk-s35ty4nyc5.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\oj428i3u1e-pj5nd1wqec.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\udypboax8c-46ein0sx1k.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\g2d7pkhupo-v0zj4ognzu.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\9bjx4l12ub-37tfw0ft22.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\oglia3hlp4-hrwsygsryq.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\sgppz7o025-pk9g2wxc8p.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\yf2qsx7pcc-ft3s53vfgj.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\yxw8nfo5b3-6cfz1n2cew.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\u5jx4y36an-6pdc2jztkx.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\t513kqqjxw-493y06b0oq.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0m9nm01q7v-iovd86k7lj.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\h2ym5abs8m-vr1egmr9el.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3p4bqag5pg-kbrnm935zg.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\10xzgd5kln-jj8uyg4cgr.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\525d6fvpo0-y7v9cxd14o.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\3nhye8sqk7-notf2xhcfb.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\qgmynhcvvs-h1s4sie4z3.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\79btjcvohm-63fj8s7r0e.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\t3bqxbgaze-0j3bgjxly4.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0lo1cltdf7-47otxtyo56.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\k40tip67bi-4v8eqarkd7.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\ltwu437nhs-356vix0kms.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\1pwbl3dou3-83jwlth58m.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\knwa0iedw4-mrlpezrjn3.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\enemezm087-lzl9nlhx6b.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\qagl7bnz8k-ag7o75518u.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\tbfptnbqf8-x0q3zqp4vz.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\0ushsoet1i-0i3buxo5is.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\uc9alz5pnh-o1o13a6vjx.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\jhrqucxpnr-ttgo8qnofa.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\b2juu3defi-2z0ns9nrw6.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\s8mg994e69-muycvpuwrr.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\gqo5u1wq97-87fc7y1x7t.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\bvtg6mosve-mlv21k5csn.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\5osg5nmx8o-116k70e1yj.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\kfhdrk8dx2-116k70e1yj.gz
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.csproj.Up2Date
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\refint\PIA-STIM.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.pdb
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\PIA-STIM.genruntimeconfig.cache
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\ref\PIA-STIM.dll
+C:\Users\bruno\OneDrive\Documentos\DIEGO Trabajos\7mo Semestre\PROGRA\PIA PROGRA STIM\PIA-STIM\PIA-STIM\PIA-STIM\obj\Debug\net9.0\compressed\6ftvkij2vq-iersz4ovvj.gz
